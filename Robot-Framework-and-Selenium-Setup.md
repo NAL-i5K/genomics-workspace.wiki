@@ -37,7 +37,7 @@ export PATH=PATH:/dir/chromedriver
 
 * Install Firefox
 Reference <http://www.tecmint.com/install-firefox-in-linux/>
-```
+```bash
 # install stable version
 yum install firefox
 
