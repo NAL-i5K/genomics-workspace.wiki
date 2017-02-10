@@ -38,9 +38,13 @@ Reference <http://www.tecmint.com/install-firefox-in-linux/>
 yum install firefox
 ```
 
-* install Xvfb
+* Install Xvfb
+Reference <http://laurent.bristiel.com/robot-framework-selenium-and-xvfb/>
 ```
 yum install xorg-x11-server-Xvfb
+
 ```
+
+* Configure Xvfb as service
 
 ## Jenkins configuration
