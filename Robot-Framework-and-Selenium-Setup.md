@@ -10,7 +10,7 @@ This page describes the procedure to build up the test framework of genomics-wor
 ## Install Jenkins
 
 ## Install Robot Framework and Selenium2library
-* Install robotframework: 
+* Install robotframework, selenium2library: 
 ```
 pip install robotframework robotframework-selenium2library
 ```   
