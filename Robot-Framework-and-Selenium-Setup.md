@@ -1,4 +1,5 @@
-
+(Tested on CentOS 7.0) 
+ 
 This page describes the procedure to build up the test framework of genomics-workspace.
 
 * [Install Jenkins](/NAL-i5K/genomics-workspace/wiki/Robot-Framework-and-Selenium-Setup#install-jenkins)
