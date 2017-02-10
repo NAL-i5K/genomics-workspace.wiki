@@ -29,6 +29,10 @@ gpgcheck=1
 gpgkey=https://dl-ssl.google.com/linux/linux_signing_key.pub
 
 yum  install  google-chrome-stable
+
+# Download chromedriver
+https://sites.google.com/a/chromium.org/chromedriver/downloads
+export PATH=PATH:/dir/chromedriver
 ```
 
 * Install Firefox
@@ -36,6 +40,10 @@ Reference <http://www.tecmint.com/install-firefox-in-linux/>
 ```
 # install stable version
 yum install firefox
+
+# Download geckodriver
+https://github.com/mozilla/geckodriver/releases
+export PATH=PATH:/dir/geckodriver
 ```
 
 * Install and Configure Xvfb 
