@@ -7,12 +7,12 @@ This page describes the procedure to build up the test framework of genomics-wor
 * [Install browsers and Xvfb](/NAL-i5K/genomics-workspace/wiki/Install browsers and Xvfb)
 * [Jenkins configuration](/NAL-i5K/genomics-workspace/wiki/Jenkins configuration)
 
-### Install Jenkins
+## Install Jenkins
 
-### Install Robot Framework
+## Install Robot Framework
 
-### Install Selenium2library
+## Install Selenium2library
 
-### Install browsers and Xvfb
+## Install browsers and Xvfb
 
-### Jenkins configuration
+## Jenkins configuration
