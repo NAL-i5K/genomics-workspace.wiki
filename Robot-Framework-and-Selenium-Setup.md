@@ -31,4 +31,5 @@ yum  install  google-chrome-stable
 
 * Install Firefox
 Reference <http://www.tecmint.com/install-firefox-in-linux/>
+
 ## Jenkins configuration
