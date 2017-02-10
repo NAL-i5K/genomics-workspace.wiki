@@ -29,4 +29,6 @@ gpgkey=https://dl-ssl.google.com/linux/linux_signing_key.pub
 yum  install  google-chrome-stable
 ```
 
+* Install Firefox
+Reference <http://www.tecmint.com/install-firefox-in-linux/>
 ## Jenkins configuration
