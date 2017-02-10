@@ -38,5 +38,9 @@ Reference <http://www.tecmint.com/install-firefox-in-linux/>
 yum install firefox
 ```
 
+* install Xvfb
+```
+yum install xorg-x11-server-Xvfb
+```
 
 ## Jenkins configuration
