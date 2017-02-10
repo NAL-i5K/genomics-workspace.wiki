@@ -16,6 +16,8 @@ pip install robotframework robotframework-selenium2library
 ```   
 ## Install browsers and Xvfb
 * Install Chrome
+Reference <http://www.tecmint.com/install-google-chrome-on-redhat-centos-fedora-linux/>
+
 ```bash
 vim  /etc/yum.repos.d/google.repo
 
@@ -31,5 +33,10 @@ yum  install  google-chrome-stable
 
 * Install Firefox
 Reference <http://www.tecmint.com/install-firefox-in-linux/>
+```
+# install stable version
+yum install firefox
+```
+
 
 ## Jenkins configuration
