@@ -19,10 +19,8 @@ pip install robotframework robotframework-selenium2library
 
 Reference <http://www.tecmint.com/install-google-chrome-on-redhat-centos-fedora-linux/>
 
-Add new repo 'google.repo' in /etc/yum.repos.d/
+Create a new repo(named 'google.repo') under /etc/yum.repos.d/
 ```bash
-vim  /etc/yum.repos.d/google.repo
-
 [google64]
 name=Google - x86_64
 baseurl=http://dl.google.com/linux/rpm/stable/x86_64
@@ -73,7 +71,7 @@ Description=X Virtual Frame Buffer Service
 After=network.target
 
 [Service] 
-ExecStart=/usr/bin/Xvfb :99 -screen 0 1024x768x24
+ExecStart=/usr/bin/Xvfb :<screen_number>-screen 0 1024x768x24
 
 [Install]
 WantedBy=multi-user.target
