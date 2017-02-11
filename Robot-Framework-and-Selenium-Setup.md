@@ -49,8 +49,17 @@ export PATH=PATH:/dir/geckodriver
 * Install and Configure Xvfb 
 Reference <http://laurent.bristiel.com/robot-framework-selenium-and-xvfb/>
 ```
+#install Vxfb
 yum install xorg-x11-server-Xvfb
+#start Xvfb
+Xvfb :<screen_number> -screen 0 800x600x16
+```
 
+add new environment variable in .bash_profile
+```bash
+export DISPLAY=:<screen_number>
+export BROWSER_PATH=/browers_dir/
+PATH=$PATH:$BROWSER_PATH
 ```
 
 ## Jenkins configuration
