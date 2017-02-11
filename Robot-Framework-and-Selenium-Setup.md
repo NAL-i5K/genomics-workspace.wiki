@@ -53,6 +53,7 @@ export PATH=PATH:/geckodriver_dir/
 
 * Install and Configure Xvfb 
 Reference <http://laurent.bristiel.com/robot-framework-selenium-and-xvfb/>
+
 ```
 #install Vxfb
 yum install xorg-x11-server-Xvfb
