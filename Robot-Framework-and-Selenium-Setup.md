@@ -30,8 +30,8 @@ gpgcheck=1
 gpgkey=https://dl-ssl.google.com/linux/linux_signing_key.pub
 ```
 
+install chrome and download chromedriver
 ```bash
-#install chrome
 yum  install  google-chrome-stable
 
 # Download chromedriver
