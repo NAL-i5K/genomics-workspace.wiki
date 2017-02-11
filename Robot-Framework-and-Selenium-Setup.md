@@ -9,6 +9,14 @@ This page describes the procedure to build up the test framework of genomics-wor
 
 ## Install Jenkins
 
+Reference https://jenkins.io/download/
+
+```
+sudo wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stable/jenkins.repo
+sudo rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
+sudo yum install jenkins
+```
+
 ## Install Robot Framework and Selenium2library
 * Install robotframework, selenium2library: 
 ```
