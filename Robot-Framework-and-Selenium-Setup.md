@@ -113,11 +113,10 @@ Menu => New Item => Freestyle project
 ```
 
 3. Set task
-```
-Build => Execute shell
-```
-
 ```bash
+Build => Execute shell
+
+#execute this script
 export DISPLAY=:<screen_number>
 robot /test_script_dir/
 
