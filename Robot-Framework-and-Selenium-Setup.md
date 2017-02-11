@@ -16,6 +16,7 @@ pip install robotframework robotframework-selenium2library
 ```   
 ## Install browsers and Xvfb
 * Install Chrome
+
 Reference <http://www.tecmint.com/install-google-chrome-on-redhat-centos-fedora-linux/>
 
 Add new repo 'google.repo' in /etc/yum.repos.d/
@@ -40,6 +41,7 @@ export PATH=PATH:/chromedriver_dir/
 ```
 
 * Install Firefox
+
 Reference <http://www.tecmint.com/install-firefox-in-linux/>
 
 Install Firefox and download geckodriver
@@ -52,6 +54,7 @@ export PATH=PATH:/geckodriver_dir/
 ```
 
 * Install and Configure Xvfb 
+
 Reference <http://laurent.bristiel.com/robot-framework-selenium-and-xvfb/>
 
 ```
@@ -59,6 +62,27 @@ Reference <http://laurent.bristiel.com/robot-framework-selenium-and-xvfb/>
 yum install xorg-x11-server-Xvfb
 #start Xvfb
 Xvfb :<screen_number> -screen 0 800x600x16
+```
+
+Set Xvfb as a daemon service
+
+Under systemd you create /etc/systemd/system/xvfb.service
+```bash
+[Unit]
+Description=X Virtual Frame Buffer Service
+After=network.target
+
+[Service] 
+ExecStart=/usr/bin/Xvfb :99 -screen 0 1024x768x24
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Start Service.
+```
+sudo systemctl enable /etc/systemd/system/xvfb.service
+sudo systemctl start xvfb 
 ```
 
 Add new environment variable in .bash_profile
