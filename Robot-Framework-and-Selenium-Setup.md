@@ -114,5 +114,9 @@ robot /test_script_dir/
 
 ```
 Build Triggers => Build periodically
+
+Reference https://en.wikipedia.org/wiki/Cron#CRON_expression
 ```bash
+# everyday AM 2:30
+30 2 * * *
 ```
