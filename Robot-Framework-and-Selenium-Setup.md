@@ -41,6 +41,7 @@ export PATH=PATH:/chromedriver_dir/
 
 * Install Firefox
 Reference <http://www.tecmint.com/install-firefox-in-linux/>
+
 Install Firefoxand download geckodriver
 ```bash
 # install firefox
