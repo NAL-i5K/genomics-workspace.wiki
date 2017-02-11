@@ -104,18 +104,17 @@ Reference https://www.tutorialspoint.com/jenkins/jenkins_managing_plugins.htm
 
 Install plugin
 ```
-Menu => Manage Jenkins => Manage Plugins => install 'Robot Framework plugin'
+#Menu => Manage Jenkins => Manage Plugins => install 'Robot Framework plugin'
 ```
 
 Create new task 
 ```
-Menu => New Item => Freestyle project
+#Menu => New Item => Freestyle project
 ```
 
-Set task command and triggers
+Set task commands and triggers
 ```bash
 #Build => Execute shell
-
 #execute this script
 export DISPLAY=:<screen_number>
 robot /test_script_dir/
