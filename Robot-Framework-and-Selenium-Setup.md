@@ -99,3 +99,7 @@ PATH=$PATH:$BROWSER_PATH
 ```
 
 ## Jenkins configuration
+
+Reference https://www.tutorialspoint.com/jenkins/jenkins_managing_plugins.htm
+
+1. Menu => Manage Jenkins => Manage Plugins => install 'Robot Framework plugin'
