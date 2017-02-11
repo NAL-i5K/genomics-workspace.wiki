@@ -106,3 +106,10 @@ Reference https://www.tutorialspoint.com/jenkins/jenkins_managing_plugins.htm
 Menu => Manage Jenkins => Manage Plugins => install 'Robot Framework plugin'
 2. Create new task 
 Menu => New Item => Freestyle project
+3. Set task
+Build => Execute shell
+```bash
+export DISPLAY=:<screen_number>
+robot /test_script_dir/
+
+```
