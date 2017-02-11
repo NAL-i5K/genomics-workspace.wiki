@@ -18,6 +18,7 @@ pip install robotframework robotframework-selenium2library
 * Install Chrome
 Reference <http://www.tecmint.com/install-google-chrome-on-redhat-centos-fedora-linux/>
 
+add new repo 'google.repo' in /etc/yum.repos.d/
 ```bash
 vim  /etc/yum.repos.d/google.repo
 
@@ -27,7 +28,10 @@ baseurl=http://dl.google.com/linux/rpm/stable/x86_64
 enabled=1
 gpgcheck=1
 gpgkey=https://dl-ssl.google.com/linux/linux_signing_key.pub
+```
 
+```bash
+#install chrome
 yum  install  google-chrome-stable
 
 # Download chromedriver
