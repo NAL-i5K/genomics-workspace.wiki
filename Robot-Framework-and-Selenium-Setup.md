@@ -43,7 +43,7 @@ export PATH=PATH:/chromedriver_dir/
 Reference <http://www.tecmint.com/install-firefox-in-linux/>
 Install Firefoxand download geckodriver
 ```bash
-# install version
+# install firefox
 yum install firefox
 # Download geckodriver
 https://github.com/mozilla/geckodriver/releases
@@ -59,7 +59,7 @@ yum install xorg-x11-server-Xvfb
 Xvfb :<screen_number> -screen 0 800x600x16
 ```
 
-add new environment variable in .bash_profile
+Add new environment variable in .bash_profile
 ```bash
 export DISPLAY=:<screen_number>
 export BROWSER_PATH=/browers_dir/
