@@ -18,7 +18,7 @@ pip install robotframework robotframework-selenium2library
 * Install Chrome
 Reference <http://www.tecmint.com/install-google-chrome-on-redhat-centos-fedora-linux/>
 
-add new repo 'google.repo' in /etc/yum.repos.d/
+Add new repo 'google.repo' in /etc/yum.repos.d/
 ```bash
 vim  /etc/yum.repos.d/google.repo
 
@@ -30,24 +30,24 @@ gpgcheck=1
 gpgkey=https://dl-ssl.google.com/linux/linux_signing_key.pub
 ```
 
-install chrome and download chromedriver
+Install Chrome and download chromedriver
 ```bash
+# Install chome
 yum  install  google-chrome-stable
-
 # Download chromedriver
 https://sites.google.com/a/chromium.org/chromedriver/downloads
-export PATH=PATH:/dir/chromedriver
+export PATH=PATH:/chromedriver_dir/
 ```
 
 * Install Firefox
 Reference <http://www.tecmint.com/install-firefox-in-linux/>
+Install Firefoxand download geckodriver
 ```bash
-# install stable version
+# install version
 yum install firefox
-
 # Download geckodriver
 https://github.com/mozilla/geckodriver/releases
-export PATH=PATH:/dir/geckodriver
+export PATH=PATH:/geckodriver_dir/
 ```
 
 * Install and Configure Xvfb 
