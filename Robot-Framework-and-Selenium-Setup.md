@@ -103,14 +103,19 @@ PATH=$PATH:$BROWSER_PATH
 Reference https://www.tutorialspoint.com/jenkins/jenkins_managing_plugins.htm
 
 1. Install plugin
-
+```
 Menu => Manage Jenkins => Manage Plugins => install 'Robot Framework plugin'
+```
 
 2. Create new task 
+```
 Menu => New Item => Freestyle project
+```
 
 3. Set task
+```
 Build => Execute shell
+```
 
 ```bash
 export DISPLAY=:<screen_number>
