@@ -102,29 +102,25 @@ PATH=$PATH:$BROWSER_PATH
 
 Reference https://www.tutorialspoint.com/jenkins/jenkins_managing_plugins.htm
 
-1. Install plugin
+Install plugin
 ```
 Menu => Manage Jenkins => Manage Plugins => install 'Robot Framework plugin'
 ```
 
-2. Create new task 
+Create new task 
 ```
 Menu => New Item => Freestyle project
 ```
 
-3. Set task
+Set task command and triggers
 ```bash
-Build => Execute shell
+#Build => Execute shell
 
 #execute this script
 export DISPLAY=:<screen_number>
 robot /test_script_dir/
 
-```
-Build Triggers => Build periodically
-
-Reference https://en.wikipedia.org/wiki/Cron#CRON_expression
-```bash
+#Build Triggers => Build periodically
 # everyday AM 2:30
 30 2 * * *
 ```
