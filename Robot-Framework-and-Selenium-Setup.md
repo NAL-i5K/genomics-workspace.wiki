@@ -64,7 +64,7 @@ yum install xorg-x11-server-Xvfb
 Xvfb :<screen_number> -screen 0 800x600x16
 ```
 
-Set Xvfb as a daemon service
+Set Xvfb as a service
 
 Under systemd you create /etc/systemd/system/xvfb.service
 ```bash
