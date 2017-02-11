@@ -113,3 +113,6 @@ export DISPLAY=:<screen_number>
 robot /test_script_dir/
 
 ```
+Build Triggers => Build periodically
+```bash
+```
