@@ -1,1 +1,1 @@
-Welcome to the genomics-workspace wiki!
+To see full documentation, please see [our readthedocs website](http://genomics-workspace.readthedocs.io/).
